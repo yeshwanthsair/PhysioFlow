@@ -89,3 +89,5 @@ app.get('/health', (req, res) => {
 app.listen(port, () => {
   console.log(`✅ Backend server running on port ${port}`);
 });
+
+export default app;
